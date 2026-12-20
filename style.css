@@ -1,0 +1,620 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #100006;
+    --dark-red: #25000d;
+    --red: #9e1238;
+    --pink: #ff426d;
+    --white: #fff1f4;
+    --muted: #c6aab2;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+button, a {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* PARTICLES */
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.particle {
+    position: absolute;
+    bottom: -30px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: rgba(10, 0, 4, 0.85);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid #4c1025;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+/* MUSIC */
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 30;
+    background: var(--red);
+    color: white;
+    padding: 13px 20px;
+    border: 1px solid var(--pink);
+    border-radius: 30px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px;
+    background:
+        linear-gradient(rgba(10,0,5,0.65), rgba(10,0,5,0.95)),
+        url("images/rose.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 900px;
+    animation: fadeIn 2s ease;
+}
+
+.small-title {
+    color: var(--pink);
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 90px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 30px #d71950;
+}
+
+.hero h1 span {
+    color: var(--pink);
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin: 20px;
+}
+
+.hero-description {
+    color: var(--muted);
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: linear-gradient(45deg, #790c2b, #e42c5e);
+    padding: 15px 30px;
+    border-radius: 40px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 30px #e42c5e;
+}
+
+.scroll-text {
+    margin-top: 65px;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--muted);
+}
+
+/* SECTIONS */
+
+.section {
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.section h2 {
+    font-size: clamp(32px, 5vw, 50px);
+    margin-bottom: 25px;
+}
+
+.dark-section {
+    background: linear-gradient(135deg, #190009, #30000e);
+}
+
+.description {
+    color: var(--muted);
+    margin: 20px auto;
+}
+
+/* TIMER */
+
+.timer-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 45px 0;
+}
+
+.timer-box {
+    background: #27000e;
+    border: 1px solid #8e2146;
+    border-radius: 15px;
+    padding: 25px;
+    min-width: 115px;
+    box-shadow: 0 0 20px rgba(255, 40, 100, 0.1);
+}
+
+.timer-box h3 {
+    font-size: 42px;
+    color: var(--pink);
+}
+
+.timer-box p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.anniversary-card {
+    background: #25000d;
+    border: 1px solid #9e1238;
+    padding: 35px;
+    max-width: 500px;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #510c25;
+}
+
+.anniversary-card span {
+    font-size: 45px;
+}
+
+.anniversary-card h3 {
+    font-size: 30px;
+    margin: 15px;
+    color: var(--pink);
+}
+
+.anniversary-card p {
+    color: var(--muted);
+    margin: 10px;
+}
+
+/* TIMELINE */
+
+.timeline {
+    max-width: 650px;
+    margin: 50px auto;
+    text-align: left;
+    border-left: 2px solid var(--pink);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 10px 30px 40px;
+}
+
+.timeline-item span {
+    font-size: 25px;
+}
+
+.timeline-item h3 {
+    color: var(--pink);
+    font-size: 25px;
+    margin: 10px 0;
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
+/* BUTTONS */
+
+button {
+    background: linear-gradient(45deg, #790c2b, #d91d54);
+    border: 1px solid #e94b75;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 14px;
+    margin: 15px 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px #d91d54;
+}
+
+/* REASONS */
+
+.reason-card {
+    background: #26000e;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 45px 20px;
+    border-radius: 20px;
+    border: 1px solid #8c1d42;
+}
+
+.reason-card span {
+    font-size: 55px;
+}
+
+.reason-card h3 {
+    font-size: 28px;
+    margin: 25px 0;
+    color: var(--pink);
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 250px));
+    justify-content: center;
+    gap: 20px;
+    margin: 40px auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #75213b;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 25px #e52b5d;
+}
+
+/* IMAGE VIEWER */
+
+.image-viewer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    z-index: 100;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.image-viewer img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 2px solid var(--pink);
+    border-radius: 10px;
+}
+
+.close-viewer {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* LOVE LETTER */
+
+.letter-card {
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 40px 25px;
+    background: #30000f;
+    border: 1px solid #a52b4c;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+.envelope {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.letter-card h3 {
+    color: var(--pink);
+    font-size: 30px;
+}
+
+.letter-text {
+    color: #f5d6df;
+    white-space: pre-line;
+    margin: 20px 0;
+}
+
+/* SECRET */
+
+input {
+    padding: 15px;
+    border-radius: 30px;
+    border: 1px solid var(--pink);
+    background: #24000c;
+    color: white;
+    outline: none;
+    width: min(300px, 90%);
+    margin: 20px 0;
+}
+
+#secretResult {
+    color: var(--pink);
+    margin: 20px;
+}
+
+/* QUIZ */
+
+.quiz-card {
+    background: #26000e;
+    max-width: 550px;
+    padding: 40px 20px;
+    border-radius: 20px;
+    border: 1px solid #8c1d42;
+    margin: 40px auto;
+}
+
+.quiz-card h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+#quizResult {
+    color: var(--pink);
+    margin: 20px;
+}
+
+/* GIFT */
+
+.gift-box {
+    display: inline-block;
+    cursor: pointer;
+    margin: 30px;
+    padding: 35px;
+    border-radius: 20px;
+    background: #3b0015;
+    border: 1px solid var(--pink);
+    transition: 0.4s;
+}
+
+.gift-box span {
+    font-size: 90px;
+}
+
+.gift-box:hover {
+    transform: scale(1.1) rotate(-5deg);
+    box-shadow: 0 0 35px #e42b5d;
+}
+
+#giftMessage {
+    color: var(--pink);
+}
+
+/* PROPOSAL */
+
+.proposal {
+    background:
+        radial-gradient(circle, #470016, #100006 70%);
+}
+
+.big-heart {
+    font-size: 100px;
+    animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.proposal-text {
+    max-width: 600px;
+    margin: 30px auto;
+    color: var(--muted);
+    line-height: 2;
+}
+
+.question {
+    color: var(--pink);
+}
+
+#proposalAnswer {
+    margin: 30px;
+    color: var(--pink);
+}
+
+/* CELEBRATION */
+
+.celebration {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(15, 0, 7, 0.97);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.celebration-content {
+    animation: fadeIn 1s ease;
+}
+
+.celebration-content h1 {
+    font-size: clamp(35px, 8vw, 65px);
+    color: var(--pink);
+}
+
+.celebration-content h2 {
+    font-size: 40px;
+    margin: 20px;
+}
+
+.celebration-content p {
+    color: var(--muted);
+    margin: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #080003;
+    border-top: 1px solid #581329;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    color: var(--pink);
+    font-size: 32px;
+}
+
+footer p {
+    color: var(--muted);
+    margin: 10px;
+}
+
+footer span {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    nav {
+        gap: 13px;
+        padding: 15px 5px;
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    nav a {
+        white-space: nowrap;
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        letter-spacing: 1px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .section {
+        padding: 80px 15px;
+    }
+
+    .timer-container {
+        gap: 10px;
+    }
+
+    .timer-box {
+        min-width: 75px;
+        padding: 15px 10px;
+    }
+
+    .timer-box h3 {
+        font-size: 30px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .gallery img {
+        height: 190px;
+    }
+
+    .music-btn {
+        bottom: 10px;
+        right: 10px;
+    }
+}

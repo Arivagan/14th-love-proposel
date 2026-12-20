@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#120006">
+
+    <title>Arivagan ❤️ Karistna | Our Love Story</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background particles -->
+    <div id="particles"></div>
+
+    <!-- Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="Poovum Kaatrum Serum 4K 60 FPS HD Video Song பூவும் காற்றும் சேரும் Song P. Unnikrishnan Sirpy.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        🎵 Play Music
+    </button>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#story">Our Story</a>
+        <a href="#memories">Memories</a>
+        <a href="#letter">Love Letter</a>
+        <a href="#proposal">Proposal</a>
+    </nav>
+
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">A STORY WRITTEN IN LOVE</p>
+
+            <h1>
+                ARIVAGAN
+                <span>❤️</span>
+                KARISTNA
+            </h1>
+
+            <h2>Our Beautiful Love Story</h2>
+
+            <p class="hero-description">
+                Every love story is beautiful,
+                but ours is my favourite.
+            </p>
+
+            <a href="#story" class="main-btn">
+                Discover Our Story ↓
+            </a>
+
+            <div class="scroll-text">
+                SCROLL TO EXPLORE
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Relationship Timer -->
+    <section class="section" id="story">
+
+        <p class="small-title">SINCE THE DAY WE MET</p>
+
+        <h2>Our Journey Together ❤️</h2>
+
+        <p class="description">
+            Every second with you is a beautiful memory.
+        </p>
+
+        <div class="timer-container">
+
+            <div class="timer-box">
+                <h3 id="days">0</h3>
+                <p>Days</p>
+            </div>
+
+            <div class="timer-box">
+                <h3 id="hours">00</h3>
+                <p>Hours</p>
+            </div>
+
+            <div class="timer-box">
+                <h3 id="minutes">00</h3>
+                <p>Minutes</p>
+            </div>
+
+            <div class="timer-box">
+                <h3 id="seconds">00</h3>
+                <p>Seconds</p>
+            </div>
+
+        </div>
+
+        <div class="anniversary-card">
+
+            <span>🌹</span>
+
+            <h3>Our 14th Month Anniversary</h3>
+
+            <p>20 December 2024</p>
+
+            <p>
+                14 months of love, memories,
+                happiness and togetherness.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Timeline -->
+    <section class="section dark-section">
+
+        <p class="small-title">OUR JOURNEY</p>
+
+        <h2>Beautiful Chapters</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <span>❤️</span>
+                <h3>20 October 2024</h3>
+                <p>The beginning of our beautiful story.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span>💕</span>
+                <h3>Our First Memories</h3>
+                <p>Every little moment became special.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span>🌹</span>
+                <h3>14 Months Together</h3>
+                <p>A beautiful milestone in our journey.</p>
+            </div>
+
+            <div class="timeline-item">
+                <span>💍</span>
+                <h3>Our Forever</h3>
+                <p>The story continues...</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Reasons -->
+    <section class="section">
+
+        <p class="small-title">A LITTLE REMINDER</p>
+
+        <h2>Why Arivagan Loves Karistna ❤️</h2>
+
+        <div class="reason-card">
+
+            <span>💗</span>
+
+            <h3 id="reason">
+                Your beautiful smile.
+            </h3>
+
+            <button onclick="showReason()">
+                Another Reason ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Gallery -->
+    <section class="section dark-section" id="memories">
+
+        <p class="small-title">CAPTURED MOMENTS</p>
+
+        <h2>Our Beautiful Memories 📸</h2>
+
+        <p class="description">
+            Every picture tells a story.
+        </p>
+
+        <div class="gallery">
+
+            <img src="images/first.jpeg"
+                 alt="Our first memory"
+                 onclick="openImage(this.src)">
+
+            <img src="images/beautiful.jpeg"
+                 alt="Our beautiful memory"
+                 onclick="openImage(this.src)">
+
+            <img src="images/special.jpeg"
+                 alt="A special memory"
+                 onclick="openImage(this.src)">
+
+            <img src="images/rose.jpeg"
+                 alt="A rose for Karistna"
+                 onclick="openImage(this.src)">
+
+        </div>
+
+    </section>
+
+
+    <!-- Image Viewer -->
+    <div id="imageViewer" class="image-viewer"
+         onclick="closeImage()">
+
+        <span class="close-viewer">&times;</span>
+
+        <img id="fullImage" src="" alt="Memory">
+
+    </div>
+
+
+    <!-- Love Letter -->
+    <section class="section" id="letter">
+
+        <p class="small-title">WORDS FROM MY HEART</p>
+
+        <h2>A Letter For You 💌</h2>
+
+        <div class="letter-card">
+
+            <div class="envelope">💌</div>
+
+            <h3>My Dear Karistna,</h3>
+
+            <p id="letterText" class="letter-text">
+                There is a special message waiting for you.
+            </p>
+
+            <button onclick="openLetter()">
+                Open My Heart ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Secret Message -->
+    <section class="section dark-section">
+
+        <p class="small-title">ONLY FOR YOU</p>
+
+        <h2>A Secret Message 🔐</h2>
+
+        <p>Enter our special password to unlock my secret.</p>
+
+        <input
+            type="password"
+            id="secretPassword"
+            placeholder="Enter password">
+
+        <button onclick="unlockSecret()">
+            Unlock ❤️
+        </button>
+
+        <p id="secretResult"></p>
+
+    </section>
+
+
+    <!-- Love Quiz -->
+    <section class="section">
+
+        <p class="small-title">LET'S PLAY</p>
+
+        <h2>How Well Do You Know Our Love? 💞</h2>
+
+        <div class="quiz-card">
+
+            <h3 id="question">
+                Who loves Karistna the most?
+            </h3>
+
+            <div id="quizOptions">
+
+                <button onclick="checkAnswer('Arivagan')">
+                    Arivagan ❤️
+                </button>
+
+                <button onclick="checkAnswer('Nobody')">
+                    Nobody
+                </button>
+
+                <button onclick="checkAnswer('Everyone')">
+                    Everyone
+                </button>
+
+            </div>
+
+            <p id="quizResult"></p>
+
+            <button onclick="nextQuestion()">
+                Next Question →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Surprise Gift -->
+    <section class="section dark-section">
+
+        <p class="small-title">SOMETHING SPECIAL</p>
+
+        <h2>A Gift For Karistna 🎁</h2>
+
+        <div class="gift-box" onclick="openGift()">
+
+            <span id="giftIcon">🎁</span>
+
+            <p>Tap to open your surprise</p>
+
+        </div>
+
+        <h3 id="giftMessage"></h3>
+
+    </section>
+
+
+    <!-- Proposal -->
+    <section class="section proposal" id="proposal">
+
+        <p class="small-title">ONE LAST THING</p>
+
+        <div class="big-heart">❤️</div>
+
+        <h2>My Dear Karistna...</h2>
+
+        <p class="proposal-text">
+            These 14 months are just the beginning.
+
+            I want to create more memories,
+            share more smiles and walk through
+            every chapter of life with you.
+
+            Will you continue this beautiful
+            journey with me forever?
+        </p>
+
+        <h2 class="question">Will You Stay With Me Forever? 💍</h2>
+
+        <div class="proposal-buttons">
+
+            <button onclick="sayYes()">
+                YES! ❤️
+            </button>
+
+            <button id="noButton" onclick="sayNo()">
+                NO 💔
+            </button>
+
+        </div>
+
+        <h2 id="proposalAnswer"></h2>
+
+    </section>
+
+
+    <!-- Final Celebration -->
+    <div id="celebration" class="celebration">
+
+        <div class="celebration-content">
+
+            <h1>❤️ YAYYYY! ❤️</h1>
+
+            <h2>Arivagan & Karistna</h2>
+
+            <p>
+                A million memories to create.
+                A lifetime of love to share.
+            </p>
+
+            <h1>I LOVE YOU! 💍</h1>
+
+            <button onclick="closeCelebration()">
+                Back to Our Story
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>ARIVAGAN ❤️ KARISTNA</h2>
+
+        <p>Our story. Our memories. Our forever.</p>
+
+        <p>Made with endless love.</p>
+
+        <span>20.10.2024 — ∞</span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
