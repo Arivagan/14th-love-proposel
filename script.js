@@ -132,7 +132,7 @@ function showReason() {
 /* 5. LOVE LETTER */
 
 const loveLetter = `
-My Dear Karistna ❤️,
+My Dear baby ❤️,
 
 I don't know how to describe my feelings
 completely in words.
@@ -140,7 +140,7 @@ completely in words.
 Since 20 October 2024,
 you have been a beautiful part of my life.
 
-These 14 months gave me so many memories,
+These 26 months gave me so many memories,
 smiles and unforgettable moments.
 
 I may not be perfect,
@@ -191,7 +191,7 @@ function unlockSecret() {
     if (password === "kari2024") {
 
         result.textContent =
-            "❤️ Karistna, you are my today, my tomorrow and my forever. Love, Arivagan! 💍";
+            "❤️ Hi mydear sexy baby Karistna, I taste you yesterday & today and daily. I wil sex you very much! 💍";
 
         celebrate();
 
@@ -250,23 +250,23 @@ const questions = [
 
     {
         question: "When did our relationship begin?",
-        options: ["20 October 2024", "20 December 2025", "1 January 2024"],
+        options: ["20 October 2024", "21 December 2007", "27 november 2007"],
         answer: "20 October 2024",
         message: "Perfect! You remember our special day! 💕"
     },
 
     {
         question: "What is my favourite thing?",
-        options: ["Money", "Making you smile", "Sleeping"],
-        answer: "Making you smile",
-        message: "Yes! Your smile is everything! 🥰"
+        options: ["Money", "your mangos", "Sleeping"],
+        answer: "your mangos",
+        message: "Yes! Your mangos are my everything! 🥰"
     },
 
     {
-        question: "How long do I want to stay with you?",
-        options: ["One month", "One year", "Forever"],
-        answer: "Forever",
-        message: "Forever and always! 💍"
+        question: "How many times do I want to taste you?",
+        options: ["One houndred", "One thousand", "infinity"],
+        answer: "infinity",
+        message: "Yaa, i want to taste you infinity times! 💍"
     }
 
 ];
@@ -355,7 +355,7 @@ function openGift() {
     if (giftOpened) {
 
         message.textContent =
-            "You already have my heart forever! ❤️";
+            "I already get your all forever! ❤️";
 
         return;
 
@@ -366,7 +366,7 @@ function openGift() {
     icon.textContent = "💝";
 
     message.textContent =
-        "Surprise! Your gift is my endless love! I LOVE YOU KARISTNA! ❤️";
+        "Surprise! Your gift is my Thampi! I LOVE YOU KUTTI THANKACHCHI! ❤️";
 
     celebrate();
 
@@ -438,7 +438,7 @@ function sayYes() {
         "flex";
 
     document.getElementById("proposalAnswer").textContent =
-        "You made my day! ❤️";
+        "You made my Wife! ❤️";
 
     celebrate();
 
@@ -450,7 +450,7 @@ function sayYes() {
 function sayNo() {
 
     document.getElementById("proposalAnswer").textContent =
-        "Aww Karistna! 🥺 You are still very special to me. ❤️";
+        "Aww Baby! 🥺 You are still very special to me. ❤️";
 
 }
 
@@ -471,4 +471,4 @@ console.log("Welcome to Arivagan ❤️ Karistna");
 
 console.log("Our love story started on 20 October 2024.");
 
-console.log("Happy 14th Month Anniversary! ❤️");
+console.log("Happy 26th Month Anniversary! ❤️");
